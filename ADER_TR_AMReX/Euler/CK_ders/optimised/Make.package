@@ -1,0 +1,3 @@
+CEXE_sources += CKder1.cpp CKder2.cpp CKder3.cpp CKder4.cpp 
+#CKder5.cpp  CKder5_rho.cpp CKder5_momx.cpp CKder5_momy.cpp CKder5_ene.cpp
+

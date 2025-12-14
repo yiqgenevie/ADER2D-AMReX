@@ -1,0 +1,34 @@
+CEXE_sources += AMR_UTILITY.cpp
+
+CEXE_sources += BCOND.cpp 
+
+CEXE_sources += INITIA.cpp
+
+CEXE_sources += VARIABLES.cpp
+
+CEXE_sources += WENO.cpp
+
+CEXE_sources += NUM_FLUX.cpp
+
+CEXE_sources += AlphaSolver.cpp
+
+CEXE_headers += SRC2D_HEADER.H
+
+CEXE_headers += GAUSS_LEGENDRE.H
+
+CEXE_headers += WENO.H
+
+CEXE_headers += AlphaSolver.H
+
+CEXE_headers += NUM_FLUX.H
+
+CEXE_headers += nchoosek.h
+
+f90EXE_sources += ADER_FORT.f90
+
+
+
+
+
+
+

@@ -1,0 +1,23 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{amsmath}
+\usepackage{multirow}
+
+\begin{document}
+
+\begin{table}[h]
+\centering
+\caption{Convergence of the 2D Euler equations (smooth vortex), periodic BCs, $\gamma = 1.4$, $T_{\text{out}} = 2$, $c_{\text{CFL}} = 0.45$. Computational domain: $[-10,10] \times [-10,10]$. Solver: \textbf{ADER6-TT}. \vspace{0.3cm}}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}\hline
+Solver & $N$ & $L_1$ & $O_{1}$ & $L_2$ & $O_{2}$ & $L_{\infty}$ & $O_{\infty}$ \\ \hline
+\multirow{5}{*}{\textbf{ADER6-TT}} 
+& $16\times 16$   & 1.218e+00 & --    & 2.766e-01 & --    & 1.668e-01 & --    \\
+& $32\times 32$   & 1.332e-01 & 3.1935 & 3.441e-02 & 3.0067 & 2.308e-02 & 2.8533 \\
+& $64\times 64$   & 4.654e-03 & 4.8388 & 1.238e-03 & 4.7972 & 9.544e-04 & 4.5961 \\
+& $128\times 128$ & 1.067e-05 & 8.7691 & 3.186e-06 & 8.6016 & 2.379e-06 & 8.6479 \\
+& $256\times 256$ & 5.653e-08 & 7.5601 & 1.274e-08 & 7.9664 & 1.196e-08 & 7.6358 \\
+\hline
+\end{tabular}
+\end{table}
+
+\end{document}

@@ -1,0 +1,5 @@
+CEXE_sources += AmrLevelAdv.cpp LevelBldAdv.cpp main.cpp
+
+CEXE_headers += AmrLevelAdv.H  PARAMETERS.H MACROS.H GLOBAL.H GLOBAL_Utility.H
+
+FEXE_headers += Adv_F.H ACCESS.H

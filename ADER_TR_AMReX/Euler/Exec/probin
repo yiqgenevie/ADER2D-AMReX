@@ -1,0 +1,17 @@
+&fortin
+
+   adv_vel = 1.d0, 1.d0, 0.d0
+
+/  # phigrad = 0.5d0, 0.6d0, 0.62d0, 0.8d0  // SCHIEREN ok 0.2d0, 0.225d0, 0.26d0, 0.3d0 
+
+&tagging
+  
+   phierr = 1.01d0, 1.1d0, 1.5d0,  1.5d0
+   
+   phigrad =  0.05d0, 0.3d0, 0.625d0, 0.9d0
+   
+   max_phigrad_lev = 10
+
+  
+
+

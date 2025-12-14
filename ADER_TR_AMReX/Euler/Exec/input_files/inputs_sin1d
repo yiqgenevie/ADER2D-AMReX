@@ -1,0 +1,64 @@
+# ------------------  INPUTS TO MAIN PROGRAM  -------------------
+max_step = 100000000
+stop_time = 1
+
+# PROBLEM SIZE & GEOMETRY
+geometry.is_periodic =  1      1    0         # y is periodic 
+geometry.coord_sys   =  0               # 0 => cart
+geometry.prob_lo     =  -0.5   -1.0       0.0  
+geometry.prob_hi     =  +0.5   +1.0     1.0   
+amr.n_cell = 8 512  4
+
+# PARAMETERS
+
+par.ACCURACY = 4 # modify!!!!!!!!!!!!!
+par.CFL = 0.45
+par.ConstTimeStep = 0
+
+par.BC = 1 1 1 1
+par.IC_TYPE = SIN1D           #{SIN1D,SMOOTHVORT,SHVORT,DMACH,RIEMANN2D} 
+par.RIEMANN_SOLVER = EX       #{EX,ADAP_NONIT,HLLC,HLL} 
+par.GRP_SOLVER = TT           #{TR0,TR1,TT}
+tr.Weighted = 1 
+par.WENO_VARIABLE = CHAR      # modify!!!!!!!!!!!!!      #{CONS,CHAR,PRIM,POSITIVE} 
+par.TIME_INTEGRATION = GAUSSLEGENDRE #{GAUSSLEGENDRE,SIMPSON}
+
+par.WENO_CHECK = 0             #necessary for DMACH test  
+par.USE_FORTRAN_FLUX = 0      #SLOWER
+par.USE_FORTRAN_WENO = 0       #FASTER
+
+par.NVARQ = 4
+par.NUMSTATE = 4
+par.NP_TIME = 3   # modify!!!!!!!!!!!!!
+par.Gamma = 1.4 
+par.VARIABLES = RHO MX MY ET
+
+# REFLUX GHOST CELL NUMSTATE
+
+amr.do_reflux      = 1
+
+# VERBOSITY
+adv.v              = 1       # verbosity in Adv
+amr.v              = 0       # verbosity in Amr
+
+# REFINEMENT / REGRIDDING
+amr.max_level       = 0      # maximum level number allowed
+amr.ref_ratio       = 2 2 2 2 # refinement ratio
+amr.regrid_int      = 2       # how often to regrid
+amr.blocking_factor = 4      # block factor in grid generation 16 for OMP
+amr.max_grid_size   = 32 8 8 8  
+amr.grid_eff        = 0.8
+
+# CHECKPOINT FILES
+amr.checkpoint_files_output = 0     # 0 will disable checkpoint files
+amr.check_file              = chk   # root name of checkpoint file
+amr.check_int               = 100   # number of timesteps between checkpoints
+
+# PLOTFILES
+amr.plot_files_output = 1     # 0 will disable plot files
+amr.plot_file         = Results/plotFiles/sin1d/plt_sin1d  # root name of plot file
+amr.plot_int          = 40    # number of timesteps between plot files
+
+# PROBIN FILENAME
+amr.probin_file = probin
+

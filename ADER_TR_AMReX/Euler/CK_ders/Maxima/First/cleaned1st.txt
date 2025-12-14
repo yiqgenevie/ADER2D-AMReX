@@ -1,0 +1,13 @@
+double term1 = 1/u0;
+double term2 = 1/pow(u0,2);
+double term3 = pow(u1,2);
+double term4 = pow(u2,2);
+double term5 = u7-1.0E+0*term1*u2*u6-1.0E+0*term1*u1*u5+5.0E-1*term2*term4*u4+5.0E-1*term2*term3*u4;
+double term6 = Gamma-1;
+double term7 = (-1.0E+0*term1*u1*u9 )+5.0E-1*term2*term4*u8+5.0E-1*term2*term3*u8-1.0E+0*term1*u10*u2+u11;
+double term8 = (u3-5.0E-1*term1*term4-5.0E-1*term1*term3)*term6+u3;
+
+rho1 = (-u5)-u10;
+momx1 = (-term5*term6)-term1*u2*u9+term2*u1*u2*u8-2*term1*u1*u5+term2*term3*u4-term1*u1*u10;
+momy1 = (-term7*term6)+term2*term4*u8-term1*u1*u6-term1*u2*u5+term2*u1*u2*u4-2*term1*u10*u2;
+Ene1 = (-term1*u2*(term7*term6+u11))-term1*u1*(term5*term6+u7)+term2*u2*u8*term8-term1*u5*term8+term2*u1*u4*term8-term1*u10*term8;

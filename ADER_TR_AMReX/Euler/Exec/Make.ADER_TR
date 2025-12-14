@@ -1,0 +1,42 @@
+AMREX_HOME ?= /Users/apple/Desktop/ADER_2D_AMReX/AMReX_BCsmod
+ADR_DIR    ?= /Users/apple/Desktop/ADER_2D_AMReX/ADER_TR_AMReX/Euler
+
+TOP := $(ADR_DIR)
+
+EBASE := main
+
+include $(AMREX_HOME)/Tools/GNUMake/Make.defs
+
+Bdirs 	:= Source Source/Src_nd Source/Src_$(DIM)d CK_ders CK_ders/optimised
+Bpack	+= $(foreach dir, $(Bdirs), $(TOP)/$(dir)/Make.package)
+Blocs   += $(foreach dir, $(Bdirs), $(TOP)/$(dir))
+
+include $(Bpack)
+
+INCLUDE_LOCATIONS += $(Blocs)
+VPATH_LOCATIONS   += $(Blocs)
+
+Pdirs 	:= Base Boundary AmrCore Amr Particle 
+Ppack	+= $(foreach dir, $(Pdirs), $(AMREX_HOME)/Src/$(dir)/Make.package)
+
+include $(Ppack)
+
+all: $(executable) 
+	@echo SUCCESS
+
+include $(AMREX_HOME)/Tools/GNUMake/Make.rules
+
+# Eigen library path (adjust to your system)
+EIGEN_DIR ?= /opt/homebrew/include/eigen3
+INCLUDE_LOCATIONS += $(EIGEN_DIR)
+
+
+INCLUDE_LOCATIONS += $(EIGEN_INC)
+# or, if that file doesn’t use INCLUDES, add:
+# CXXFLAGS += $(EIGEN_INC)
+
+# Add sanitizers
+#SAN_FLAGS := -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1
+
+#CXXFLAGS += $(SAN_FLAGS)
+#LDFLAGS  += $(SAN_FLAGS)

@@ -1,0 +1,40 @@
+ 0: amrex::BLBackTrace::print_backtrace_info(__sFILE*) (in main2d.llvm.ex) (AMReX_BLBackTrace.cpp:0)
+
+ 1: amrex::BLBackTrace::handler(int) (in main2d.llvm.ex) (AMReX_BLBackTrace.cpp:71)
+
+ 2: _sigtramp (in libsystem_platform.dylib) + 56
+
+ 3: __swrite (in libsystem_c.dylib) + 24
+
+ 4: _swrite (in libsystem_c.dylib) + 108
+
+ 5: __sfvwrite (in libsystem_c.dylib) + 548
+
+ 6: fwrite (in libsystem_c.dylib) + 316
+
+ 7: std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char) (in main2d.llvm.ex) (locale:1271)
+
+ 8: std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long) (in main2d.llvm.ex) (ostream:674)
+
+ 9: AlphaSolver::ThrowAlphaFallback(double, double) const (in main2d.llvm.ex) (AlphaSolver.cpp:106)
+
+10: AlphaSolver::AdaptiveAlpha(std::__1::vector<double, std::__1::allocator<double>> const&, std::__1::vector<double, std::__1::allocator<double>> const&, double, double, AlphaStrategy, int) const (in main2d.llvm.ex) (AlphaSolver.cpp:0)
+
+11: NUMERICAL_FLUX::FORCE_ALPHA_Flux(std::__1::vector<double, std::__1::allocator<double>> const&, std::__1::vector<double, std::__1::allocator<double>> const&) (in main2d.llvm.ex) (NUM_FLUX.cpp:0)
+
+12: NUMERICAL_FLUX::NumericalFluxGLPoints_FORCEALPHA_HEOC(int) (in main2d.llvm.ex) (NUM_FLUX.cpp:976)
+
+13: NUMERICAL_FLUX::GRP_Solve(int, int, int) (in main2d.llvm.ex) (NUM_FLUX.cpp:175)
+
+14: ADER_FLUX (in main2d.llvm.ex) (AMR_UTILITY.cpp:0)
+
+15: AmrLevelAdv::advance(double, double, int, int) (in main2d.llvm.ex) (AmrLevelAdv.cpp:405)
+
+16: amrex::Amr::timeStep(int, double, int, int, double) (in main2d.llvm.ex) (AMReX_Amr.cpp:2121)
+
+17: amrex::Amr::coarseTimeStep(double) (in main2d.llvm.ex) (AMReX_Amr.cpp:2439)
+
+18: main (in main2d.llvm.ex) (main.cpp:54)
+
+19: start (in dyld) + 6076
+

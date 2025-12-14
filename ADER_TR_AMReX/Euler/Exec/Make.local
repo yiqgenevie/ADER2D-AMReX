@@ -1,0 +1,20 @@
+# 用苹果 clang，先关 MPI（没装就会报错）
+COMP      := clang
+USE_MPI   := FALSE
+USE_OMP   := TRUE    # 需要 OpenMP 就开；不用就 FALSE
+
+# 基础
+DIM       := 2
+PRECISION := DOUBLE
+DEBUG     := FALSE
+
+# 指向你本机的 AMReX（你这套工程自带的是 AMReX_BCsmod）
+AMREX_HOME := /Users/apple/Desktop/ADER_2D_AMReX/AMReX_BCsmod
+
+# 纯目录（不要写 -I），AMReX 会自动加 -I
+INCLUDE_LOCATIONS += /opt/homebrew/include/eigen3
+INCLUDE_LOCATIONS += /opt/homebrew/opt/libomp/include
+
+# Apple clang 的 OpenMP 连接
+CXXFLAGS += -Xpreprocessor -fopenmp
+LDFLAGS  += -L/opt/homebrew/opt/libomp/lib -lomp

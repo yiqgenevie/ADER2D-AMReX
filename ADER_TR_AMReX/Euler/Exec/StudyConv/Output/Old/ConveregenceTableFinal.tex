@@ -1,0 +1,49 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%
+% ADER paper JCP TORO
+% December 27, 2020
+%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[3p]{elsarticle}
+
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{color}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{ctable}
+\newcolumntype{Y}[1]{>{\centering\arraybackslash}p{#1}}
+\renewcommand{\familydefault}{\sfdefault}
+\newcommand\T{\rule{0pt}{2.2ex}}       % Top strut
+\newcommand\B{\rule[-1.1ex]{0pt}{0pt}} % Bottom strut
+\usepackage{mathtools}
+\DeclarePairedDelimiter\abs{\lvert}{\rvert}%
+\DeclarePairedDelimiter\norm{\lVert}{\rVert}%
+
+
+\begin{document}
+
+\begin{table}[h!]
+	\centering
+	\setlength{\aboverulesep}{140pt}
+	\setlength{\belowrulesep}{140pt}
+	\renewcommand{\arraystretch}{1.25} 	
+	\resizebox{\textwidth}{!}{%
+		\begin{tabular}{p{1.85cm}Y{1.5cm}Y{1.7cm}Y{1.6cm}Y{1.7cm}Y{1.5cm}Y{1.7cm}Y{1.5cm}Y{1.3cm}} 
+			\specialrule{.23em}{.11em}{.11em}\\[-1.5ex]
+			{\large Method} & {\large$ N $} & {\large${ L}_{\infty} $ error} & {\large${ L}_{\infty} $ order} & {\large${L}_{1}$ error} & {\large${L}_{1}$ order} & {\large${L}_{2}$ error} & {\large${L}_{2} $ order} & {\large Runtime} \\[1.5ex] \specialrule{.14em}{.06em}{.06em}\\								
+& $ 16 \times 16 $ & $ 0.0653005428 $ & $ 0 $ & $ 0.3903385153 $  & $ - $ & $ 0.0871467039 $ & $ - $ & - \\ 
+& $ 32 \times 32 $ & $ 0.0045081253 $ & $ 1 $ & $ 0.0216919129 $  & $ 4.0158 $ & $ 0.0053880432 $ & $ 3.8567 $ & 4.1696 \\ 
+& $ 64 \times 64 $ & $ 0.0000747267 $ & $ 2 $ & $ 0.0004447713 $  & $ 5.7740 $ & $ 0.0000984840 $ & $ 5.9150 $ & 5.6082 \\ 
+& $ 128 \times 128 $ & $ 0.0000747267 $ & $ 3 $ & $ 0.0004447713 $  & $ 0 $ & $ 0.0000984840 $ & $ 0 $ & 0 \\ 
+			
+			
+		\end{tabular} }    
+\end{table}
+
+
+\end{document}
+
+

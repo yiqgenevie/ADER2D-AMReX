@@ -1,0 +1,19 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{amsmath}
+\begin{document}
+
+\begin{table}[h]
+\centering
+\caption{Convergence on Euler 2D (SMOOTHVORT), periodic in y, (gamma=1.4). Solver: 	extbf{ADER-TR14}. Runtime is wall-clock seconds. \vspace{0.3cm}}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\hline
+Solver & $N$ & $L_1$ & $O_{1}$ & $L_2$ & $O_{2}$ & $L_{\infty}$ & $O_{\infty}$ & runtime [s] \\ \hline
+\textbf{TR14} & 32 & 2.162e-01 & -- & 5.278e-02 & -- & 3.572e-02 & -- & 0.2824 \\
+\textbf{TR14} & 64 & 1.189e-02 & 4.1841 & 2.885e-03 & 4.1933 & 2.411e-03 & 3.8890 & 2.1595 \\
+\textbf{TR14} & 128 & 3.272e-04 & 5.1836 & 9.507e-05 & 4.9234 & 9.075e-05 & 4.7317 & 16.5157 \\
+\textbf{TR14} & 256 & 3.923e-06 & 6.3821 & 1.164e-06 & 6.3514 & 1.130e-06 & 6.3281 & 130.3985 \\
+\textbf{TR14} & 512 & 1.300e-07 & 4.9148 & 2.764e-08 & 5.3968 & 2.510e-08 & 5.4922 & 1012.7178 \\
+\hline\end{tabular}
+\end{table}
+
+\end{document}

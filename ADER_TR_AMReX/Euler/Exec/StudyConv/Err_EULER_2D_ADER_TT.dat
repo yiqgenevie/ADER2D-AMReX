@@ -1,0 +1,18 @@
+# This File is the Output of AMReX_ADER_TT and   contains the L1, L2 and Linf errors together with   the run time
+# L1 nlin L2 nlin Linf nlin Run time 
+0.0000295832 
+ 
+0.0000075572 
+ 
+0.0000058038 
+ 
+1.271e+04 
+ 
+5940 
+ 
+6011 
+ 
+1.965e+04 
+ 
+3.044e+04 
+ 
